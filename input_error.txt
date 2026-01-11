@@ -1,0 +1,8 @@
+start {
+   create type x;
+   x = 10  // ERROR: Missing semicolon here!
+   
+   check (x > 5) {
+       show "Error test";
+   }
+} end

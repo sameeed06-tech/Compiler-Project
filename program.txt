@@ -1,0 +1,32 @@
+function compareNumbers
+start
+    show "Enter first number" =>
+    get num1 =>
+
+    show "Enter second number" =>
+    get num2 =>
+
+    check num1 @@ num2
+    start
+        show "First number is greater" =>
+    end
+
+    else if num1 !! num2
+    start
+        show "Second number is greater" =>
+    end
+
+    otherwise
+    start
+        show "Both numbers are equal" =>
+    end
+
+    repeat i ::: 1 => check i ^^ 5
+    start
+        show "Counting: " =>
+        show i =>
+        increase i =>
+    end
+
+    give 0 =>
+end

@@ -1,0 +1,14 @@
+start {
+   create type x;
+   x = 10;
+
+   check (x > 5) {
+       show "Big Number";
+   } otherwise {
+       show "Small Number";
+   }
+
+   repeat (x < 20) {
+       x = x + 1;
+   }
+} end
